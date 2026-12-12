@@ -1,6 +1,6 @@
-TwoPaCo 1.1.0
+TwoPaCo 1.1.1
 
-Release date: 1st February 2025
+Release date: 12th December 2026
 =============================
 
 Authors
